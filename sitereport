@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Report | Sijan Bahadur Kunwar</title>
+</head>
+<body>
+
+    <header>
+        <h1>Sijan Bahadur Kunwar</h1>
+    </header>
+
+    <main>
+        <h2>Site Report</h2>
+
+        <h3>Introduction</h3>
+        <p>
+            This page will contain my website development experience,
+            design decisions, debugging process and reflection.
+        </p>
+
+        <h3>Development Experience</h3>
+        <p>
+            My development experience and learning process will be
+            documented here.
+        </p>
+
+        <h3>Design Decisions</h3>
+        <p>
+            My website design choices will be explained here.
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sijan Bahadur Kunwar</p>
+    </footer>
+
+</body>
+</html>
