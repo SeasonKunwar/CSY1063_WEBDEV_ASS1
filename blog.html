@@ -1,24 +1,149 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog Sijan Bahadur Kunwar</title>
+    <title>Journal | Sijan Bahadur Kunwar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
 
-    <header>
-        <h1>Sijan Bahadur Kunwar</h1>
-    </header>
+<header class="navbar">
+    <a href="index.html" class="logo">SIJAN<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="project.html">Projects</a>
+        <a class="active" href="blog.html">Journal</a>
+        <a href="sitereport.html">Site Report</a>
+        <a class="nav-button" href="contact.html">Let's Talk ↗</a>
+    </nav>
+</header>
 
-    <main>
-        <h2>My Blog</h2>
-        <p>This page will contain my blog posts.</p>
-    </main>
+<main>
+    <section class="page-heading container">
+        <p class="eyebrow">03 / NOTES FROM THE PROCESS</p>
+        <h1>The learning <span class="gradient">curve.</span></h1>
+        <p class="muted">Thoughts about creativity, front-end development and learning.</p>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 Sijan Bahadur Kunwar</p>
-    </footer>
+    <article class="blog-layout container">
+
+        <aside class="blog-sidebar">
+            <p class="eyebrow">IN THIS ARTICLE</p>
+            <a href="#start">01 — The blank page</a>
+            <a href="#structure">02 — Structure first</a>
+            <a href="#details">03 — Details matter</a>
+            <a href="#practice">04 — Keep practising</a>
+        </aside>
+
+        <div class="blog-content">
+
+            <div class="blog-cover">
+                <div class="cover-circle"></div>
+                <h2>BUILD<br><em>to learn.</em></h2>
+                <small>A NOTE ON THE CREATIVE PROCESS / 001</small>
+            </div>
+
+            <div class="article-meta">
+                <span>LEARNING JOURNAL</span>
+                <span>5 MIN READ</span>
+            </div>
+
+            <h2 id="start">Every new skill starts with a blank page.</h2>
+
+            <p>
+                Learning web development is not simply about memorising
+                tags or making a page look attractive. It is about
+                understanding how separate pieces fit together to
+                create an experience someone can use.
+            </p>
+
+            <p>
+                A blank HTML file can feel intimidating. There are
+                many directions to take: a portfolio, a shop, a blog
+                or an interactive tool. The most useful first step
+                is deciding what the page needs to communicate.
+            </p>
+
+            <div class="blog-visual">
+                <div class="code-card">
+                    <span>index.html</span>
+                    <p>&lt;main&gt;</p>
+                    <p>&nbsp;&nbsp;&lt;section&gt;</p>
+                    <p>&nbsp;&nbsp;&lt;/section&gt;</p>
+                    <p>&lt;/main&gt;</p>
+                </div>
+            </div>
+
+            <h2 id="structure">Structure first, style second.</h2>
+
+            <p>
+                HTML provides the meaning and structure of a website.
+                Semantic elements such as header, nav, main, article
+                and footer make the page easier to understand and
+                maintain.
+            </p>
+
+            <p>
+                CSS controls the presentation: spacing, colours,
+                typography, alignment and responsive behaviour.
+                Keeping these responsibilities separate makes
+                a project easier to maintain.
+            </p>
+
+            <blockquote>
+                "A good interface should make the next step feel obvious."
+            </blockquote>
+
+            <h2 id="details">The details matter.</h2>
+
+            <p>
+                Small decisions can change how a website feels.
+                Consistent spacing creates rhythm. A clear type scale
+                helps visitors understand what matters. Colour can
+                guide attention, while contrast helps keep text readable.
+            </p>
+
+            <p>
+                Hover states and subtle transitions provide feedback,
+                but animation should support the content rather than
+                distract from it.
+            </p>
+
+            <h2 id="practice">Keep practising, keep improving.</h2>
+
+            <p>
+                Debugging is part of development. A layout that breaks
+                on a smaller screen or a link that points to the wrong
+                page is a clue that something needs attention.
+            </p>
+
+            <p>
+                Testing one change at a time, checking the browser
+                console and validating HTML and CSS can make problems
+                easier to locate.
+            </p>
+
+            <p>
+                The best way to improve is to keep building, reviewing
+                and refining. Each project creates another opportunity
+                to understand a concept more deeply.
+            </p>
+
+            <a href="project.html" class="text-link">Explore my projects ↗</a>
+
+        </div>
+    </article>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">SIJAN<span>.</span></a>
+    <p>Designed and built as a learning portfolio.</p>
+    <p>© <span class="year"></span> SIJAN BAHADUR KUNWAR</p>
+</footer>
 
 </body>
 </html>
