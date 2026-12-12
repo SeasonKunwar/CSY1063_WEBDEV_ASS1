@@ -1,39 +1,106 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Sijan Bahadur Kunwar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
 
-    <header>
-        <h1>Sijan Bahadur Kunwar</h1>
-    </header>
+<header class="navbar">
+    <a href="index.html" class="logo">SIJAN<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="project.html">Projects</a>
+        <a href="blog.html">Journal</a>
+        <a href="sitereport.html">Site Report</a>
+        <a class="nav-button active" href="contact.html">Let's Talk ↗</a>
+    </nav>
+</header>
 
-    <main>
-        <h2>Contact Me</h2>
+<main>
+    <section class="page-heading container">
+        <p class="eyebrow">04 / OPEN CHANNEL</p>
+        <h1>Have a good<br><span class="gradient">one in mind?</span></h1>
+        <p class="muted">Questions, ideas or opportunities? Send me a message.</p>
+    </section>
 
-        <p>Email: your@email.com</p>
-        <p>Location: Kathmandu, Nepal</p>
+    <section class="contact-layout container">
 
-        <form action="mailto:your@email.com" method="post" enctype="text/plain">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name">
+        <div class="contact-details">
+            <p class="eyebrow">CONTACT DETAILS</p>
+            <h2>Say hello<span class="gradient">.</span></h2>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email">
+            <p class="muted">
+                I'm interested in thoughtful conversations about
+                design, technology and learning.
+            </p>
 
-            <label for="message">Message</label>
-            <textarea id="message" name="message"></textarea>
+            <div class="detail-item">
+                <small>EMAIL</small>
+                <a href="mailto:YOUR_EMAIL@example.com">
+                    YOUR_EMAIL@example.com ↗
+                </a>
+            </div>
 
-            <button type="submit">Send</button>
+            <div class="detail-item">
+                <small>LOCATION</small>
+                <p>Nepal</p>
+            </div>
+
+            <div class="detail-item">
+                <small>AVAILABILITY</small>
+                <p>Open to learning opportunities</p>
+            </div>
+
+            <p class="replace-note">
+                Replace the example email with your real email address.
+            </p>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+            <p class="eyebrow">SEND A MESSAGE</p>
+
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Your name" required>
+
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email"
+                   placeholder="your@email.com" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject"
+                   placeholder="What's this about?" required>
+
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="6"
+                      placeholder="Write your message..." required></textarea>
+
+            <button type="submit" class="btn primary">
+                Prepare email ↗
+            </button>
+
+            <p class="form-hint">
+                This form opens your default email application.
+                It does not store messages on this website.
+            </p>
+
+            <p id="form-status" role="status"></p>
         </form>
-    </main>
 
-    <footer>
-        <p>&copy; 2026 Sijan Bahadur Kunwar</p>
-    </footer>
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">SIJAN<span>.</span></a>
+    <p>Designed and built as a learning portfolio.</p>
+    <p>© <span class="year"></span> SIJAN BAHADUR KUNWAR</p>
+</footer>
 
 </body>
 </html>
