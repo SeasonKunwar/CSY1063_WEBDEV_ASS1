@@ -134,12 +134,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const formData = new FormData(contactForm);
 
-            // CHANGE THIS TO YOUR REAL EMAIL ADDRESS
-            const recipient = "YOUR_EMAIL@example.com";
+            const recipient = "seasonkunwar12345@gmail.com";
 
             const status = document.querySelector("#form-status");
 
-            if (recipient === "YOUR_EMAIL@example.com") {
+            if (recipient === "seasonkunwar12345@gmail.com") {
 
                 status.textContent =
                     "Please configure the recipient email in main.js first.";
