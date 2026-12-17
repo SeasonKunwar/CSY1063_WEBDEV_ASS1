@@ -123,9 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const contactForm = document.querySelector("#contact-form");
 
     if (contactForm) {
-
         contactForm.addEventListener("submit", event => {
-
             event.preventDefault();
 
             if (!contactForm.reportValidity()) {
@@ -133,18 +131,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             const formData = new FormData(contactForm);
-
             const recipient = "seasonkunwar12345@gmail.com";
-
-            const status = document.querySelector("#form-status");
-
-            if (recipient === "seasonkunwar12345@gmail.com") {
-
-                status.textContent =
-                    "Please configure the recipient email in main.js first.";
-
-                return;
-            }
 
             const name = formData.get("name");
             const email = formData.get("email");
@@ -152,18 +139,23 @@ document.addEventListener("DOMContentLoaded", () => {
             const message = formData.get("message");
 
             const emailSubject = encodeURIComponent(subject);
-
             const emailBody = encodeURIComponent(
-                `Name: ${name}\n` +
-                `Email: ${email}\n\n` +
+                `Name: ${name}\\n` +
+                `Email: ${email}\\n\\n` +
                 `${message}`
             );
 
-            window.location.href =
+            const mailtoLink =
                 `mailto:${recipient}?subject=${emailSubject}&body=${emailBody}`;
 
-        });
+            window.location.href = mailtoLink;
 
+            const status = document.querySelector("#form-status");
+            if (status) {
+                status.textContent =
+                    "Your email application should open with your message prepared.";
+            }
+        });
     }
 
 });
